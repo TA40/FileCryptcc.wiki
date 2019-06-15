@@ -2,7 +2,7 @@
 
 Returns statistics from user income and the total available balance on the account.
 
-### Arguments:
+# Arguments:
 
 **apikey** : Your ApiKey from FileCrypt
 
@@ -12,6 +12,6 @@ Returns statistics from user income and the total available balance on the accou
 
 **day** (optional): month (DD) (13)
 
-### Response:
+# Response:
 
 https://filecrypt.cc/docs/index.htm#api-User-Earnings
