@@ -1,4 +1,4 @@
-## Filecrypt.containerList(apikey,state=None,fav=None)
+## FileCrypt.containerList(apikey,state=None,fav=None)
 
 Returns all Containers from your FileCrypt Account
 
