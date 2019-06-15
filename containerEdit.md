@@ -1,4 +1,4 @@
-## Filecrypt.containerEdit(apikey,name,mirrors,container_id,password=None,captcha=None,allow_cnl=None,allow_dlc=None,allow_links=None,groupid=None)
+## FileCrypt.containerEdit(apikey,name,mirrors,container_id,password=None,captcha=None,allow_cnl=None,allow_dlc=None,allow_links=None,groupid=None)
 
 This function allows you to edit an filecrypt.cc protected folder.<br>
 Once you submit mirror_1 all links are permanently removed from this folder and will be replaced with the once submitted.<br>
