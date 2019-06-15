@@ -1,4 +1,4 @@
-## containerRemove(apikey,container_id)
+## FileCrypt.containerRemove(apikey,container_id)
 
 **Move** folder from public to trashbin the folder will not be public available.
 
