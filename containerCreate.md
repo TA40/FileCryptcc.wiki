@@ -1,4 +1,4 @@
-## containerCreate(apikey,name,mirrors,password=None,captcha=None,allow_cnl=None,allow_dlc=None,allow_links=None,groupid=None)
+## FileCrypt.containerCreate(apikey,name,mirrors,password=None,captcha=None,allow_cnl=None,allow_dlc=None,allow_links=None,groupid=None)
 
 This function allows you to create an filecrypt.cc protected folder.
 
