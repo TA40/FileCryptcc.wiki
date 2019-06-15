@@ -1,4 +1,4 @@
-## Filecrypt.userApiKey(apikey)
+## FileCrypt.userApiKey(apikey)
 
 Returns information about an ApiKey.
 
