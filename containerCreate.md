@@ -36,6 +36,8 @@ This function allows you to create an filecrypt.cc protected folder.
           ]
         ]
 ```
+all strings in the first and second list (where the other lists should be) will be skipped
+
 **password**(optional): password of your folder
 
 **captcha**(optional): enable captcha? Allowed Values: 0,1
