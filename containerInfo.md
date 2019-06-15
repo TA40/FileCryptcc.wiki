@@ -1,4 +1,4 @@
-## Filecrypt.containerInfo(apikey,container_id)
+## FileCrypt.containerInfo(apikey,container_id)
 
 Returns an sorted object containing every link in your folder.
 
