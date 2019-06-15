@@ -10,4 +10,4 @@ Creates a new Group with the chosen Name
 
 # Response:
 
-https://filecrypt.cc/docs/index.htm#api-Container-status
+https://filecrypt.cc/docs/index.htm#api-Group-add
