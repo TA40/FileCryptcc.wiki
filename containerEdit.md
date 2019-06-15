@@ -40,6 +40,8 @@ If you would like to replace just a mirror please use our info api to get inform
           ]
         ]
 ```
+all strings in the first and second list (where the other lists should be) will be skipped
+
 **password**(optional): password of your folder
 
 **captcha**(optional): enable captcha? Allowed Values: 0,1
