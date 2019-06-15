@@ -1,4 +1,4 @@
-## Filecrypt.containerMyFolder(apikey,state=None,groupid=None)
+## FileCrypt.containerMyFolder(apikey,state=None,groupid=None)
 
 Returns a short list of your own folders filtered by state (if passed as parameter).<br>
 Please note every Object child of the container-Node starts with a trailing _
