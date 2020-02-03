@@ -8,12 +8,12 @@ If you would like to replace just a mirror please use our info api to get inform
 
 **apikey** : Your ApiKey from FileCrypt
 
-**name**: name of your folder
+**mirrors**: mirrors in a tripple listed list. This way you can determine the mirrors and the backups.
 
 **container_id**: the container_id as string
+```     
 
-**mirrors**: mirrors in a tripple listed list. This way you can determine the mirrors and the backups.
-```     [
+        [
           [
             [
               "mirror_0_link1",
@@ -41,6 +41,8 @@ If you would like to replace just a mirror please use our info api to get inform
         ]
 ```
 all strings in the first and second list (where the other lists should be) will be skipped
+
+**name**(optional): name of your folder
 
 **password**(optional): password of your folder
 
